@@ -103,6 +103,10 @@
   "sha1": "25134fe8fc871dd1ccb7f1dd835bc26c4cd474f1",
   "version": 2
  },
+ "canadabuys-awards/daily/2026-12-06.parquet": {
+  "sha1": "c4ff229c939e82139d9546663af26bf0658baaa8",
+  "version": 2
+ },
  "canadabuys-contracts/2008-2009/base.parquet": {
   "sha1": "bfca16d250bc0e360bb0bfed3689e46850d48207",
   "version": 2
@@ -321,6 +325,10 @@
  },
  "canadabuys-tenders/daily/2026-12-05.parquet": {
   "sha1": "87a883b83dfe72bde32eff58400fe28c3aa62e8b",
+  "version": 2
+ },
+ "canadabuys-tenders/daily/2026-12-06.parquet": {
+  "sha1": "534dfa1693bce6d7923ada785e4260feb1351f7c",
   "version": 2
  },
  "canadabuys-tenders/undated/m-2026-11.parquet": {
