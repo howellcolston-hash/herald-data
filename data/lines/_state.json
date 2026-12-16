@@ -391,6 +391,10 @@
   "sha1": "01273104b30c807807f8865eaaf7a75be1ffd090",
   "version": 2
  },
+ "canadabuys-tenders/daily/2026-12-16.parquet": {
+  "sha1": "fcc577a04d5920079241e1ac93abef8694a99595",
+  "version": 2
+ },
  "canadabuys-tenders/undated/m-2026-11.parquet": {
   "sha1": "565d1a52c8efeaca19e46b623cd909c269b9c633",
   "version": 2
@@ -621,6 +625,10 @@
  },
  "toronto-solicitations/daily/2026-12-15.parquet": {
   "sha1": "f3dd662ca6f64d087fc1477d6eae7baf9f153e47",
+  "version": 2
+ },
+ "toronto-solicitations/daily/2026-12-16.parquet": {
+  "sha1": "2d9b3f6f1a164ea8075e68b193c9127e90b440e6",
   "version": 2
  }
 }
