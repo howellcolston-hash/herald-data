@@ -431,6 +431,10 @@
   "sha1": "21e061fbf1d790bcfeae6e0adbf77773981aff81",
   "version": 2
  },
+ "canadabuys-tenders/daily/2026-12-21.parquet": {
+  "sha1": "752d8e938deff7fd7e57208dc07904c99fadee31",
+  "version": 2
+ },
  "canadabuys-tenders/undated/m-2026-11.parquet": {
   "sha1": "565d1a52c8efeaca19e46b623cd909c269b9c633",
   "version": 2
@@ -545,6 +549,10 @@
  },
  "toronto-awards/daily/2026-12-18.parquet": {
   "sha1": "2e0a67d85444883a6c9cc6dbf11cba50dddb7845",
+  "version": 2
+ },
+ "toronto-awards/daily/2026-12-21.parquet": {
+  "sha1": "e48e5b41baacde3f94fd9691fbe1fd1dd548f2e4",
   "version": 2
  },
  "toronto-awards/undated/base.parquet": {
