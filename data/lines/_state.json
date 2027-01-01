@@ -51,12 +51,20 @@
   "sha1": "ad711a1c0f7e821d705f0d3006d3db7a60bf8df7",
   "version": 2
  },
+ "canadabuys-awards/2022-2023/m-2026-12.parquet": {
+  "sha1": "2ccdc6b63915504c7e3cdf912ab3cd53281644c0",
+  "version": 2
+ },
  "canadabuys-awards/2023-2024/base.parquet": {
   "sha1": "59456c9eb615590c63bab217dd3af9b22cc2e1f7",
   "version": 2
  },
  "canadabuys-awards/2023-2024/m-2026-11.parquet": {
   "sha1": "88d9a4f9823938f1a80ca9282c36a66fcebc7a72",
+  "version": 2
+ },
+ "canadabuys-awards/2023-2024/m-2026-12.parquet": {
+  "sha1": "511932e1e340a3840d14a44f7f12be8c53850935",
   "version": 2
  },
  "canadabuys-awards/2024-2025/base.parquet": {
@@ -67,12 +75,20 @@
   "sha1": "791b37ad9e8734941882c80f3e4a516280fc8685",
   "version": 2
  },
+ "canadabuys-awards/2024-2025/m-2026-12.parquet": {
+  "sha1": "dbb21a24e70d89261ef10e1e077b3e5695d0f4cb",
+  "version": 2
+ },
  "canadabuys-awards/2025-2026/base.parquet": {
   "sha1": "14aca34760dc869fdf52bc0504b40dee2f4f1847",
   "version": 2
  },
  "canadabuys-awards/2025-2026/m-2026-11.parquet": {
   "sha1": "fe3141500d68c5855b4541809ab735cd953beec6",
+  "version": 2
+ },
+ "canadabuys-awards/2025-2026/m-2026-12.parquet": {
+  "sha1": "bb1fc363604895fe181a9b54e1bb4bb890429b9c",
   "version": 2
  },
  "canadabuys-awards/2026-2027/base.parquet": {
@@ -83,108 +99,12 @@
   "sha1": "309b5ad87e366402313f0a7e59992e5741802f80",
   "version": 2
  },
- "canadabuys-awards/daily/2026-12-01.parquet": {
-  "sha1": "c1aa9c06a883275cdb74ddf7e92f6a8351888f53",
+ "canadabuys-awards/2026-2027/m-2026-12.parquet": {
+  "sha1": "dd809fbe8c1249169d92d156a0a517ddd9916b47",
   "version": 2
  },
- "canadabuys-awards/daily/2026-12-02.parquet": {
-  "sha1": "176d1f2e840b4813745f07bd86b92dc100927e31",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-03.parquet": {
-  "sha1": "5c130b028d960fa583d5abf7958b5835957bf3f8",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-04.parquet": {
-  "sha1": "c7d3353de5fe15446279128635bd7678f649bb81",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-05.parquet": {
-  "sha1": "25134fe8fc871dd1ccb7f1dd835bc26c4cd474f1",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-06.parquet": {
-  "sha1": "c4ff229c939e82139d9546663af26bf0658baaa8",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-09.parquet": {
-  "sha1": "1c63bfce2703346748904308e793387cce8f12c9",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-10.parquet": {
-  "sha1": "2206814159246740ef053ad36a97ec6a8ec61f40",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-11.parquet": {
-  "sha1": "7948b332fb52b742324643d16f9c26e643f55259",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-12.parquet": {
-  "sha1": "28e56e161d5cd021d5da4a0359ac12cbbdc88a3b",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-13.parquet": {
-  "sha1": "ae5bceaec3a18fc688bf663403a56c68db7df31a",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-14.parquet": {
-  "sha1": "d1ae1b0591dc136ccc51c211862c4da91fd8ed78",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-15.parquet": {
-  "sha1": "7c93536e4472328d89cb532bc06bbb3f54fa15ca",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-16.parquet": {
-  "sha1": "ab0b7ab87e75efe889d3fca2f9e5f97fa3a38dcc",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-17.parquet": {
-  "sha1": "4577ea710577d86046f2462885f0121204e3d7ee",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-18.parquet": {
-  "sha1": "b4e2955eed21faa30690dac4142513670ad19837",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-19.parquet": {
-  "sha1": "0dfcc2a0115c775939c40d6ca232928337c46fac",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-20.parquet": {
-  "sha1": "76f9edaf96b276381dd8c6b98cf88d718d30aefd",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-22.parquet": {
-  "sha1": "0ac1f0f328c2a40f7fcbd56149f3e54403911214",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-23.parquet": {
-  "sha1": "1cbd4b9ca036edcb30cfbc48b482ae2f068ea138",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-24.parquet": {
-  "sha1": "11ef1cab54eaf31463d88d088955362da7632981",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-25.parquet": {
-  "sha1": "94e22c71776760cbd839a5b27498420e24f5f72d",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-27.parquet": {
-  "sha1": "df56b10a978048340ff92737d2e0bbe4f83d8e9a",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-29.parquet": {
-  "sha1": "63bb86f29242f022582bbe3ba14106f0cc30ad32",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-30.parquet": {
-  "sha1": "f04f8661fca6e6237236c6d3378d9ad7133df9a4",
-  "version": 2
- },
- "canadabuys-awards/daily/2026-12-31.parquet": {
-  "sha1": "e6e629f92b78f65e9360060176ff9e12ed1a3d8f",
+ "canadabuys-awards/daily/2027-01-01.parquet": {
+  "sha1": "7d436ed28d7802cdc90691a184f81b8bf040846d",
   "version": 2
  },
  "canadabuys-contracts/2008-2009/base.parquet": {
@@ -279,8 +199,8 @@
   "sha1": "3426b1dcdb257c42a4bf36f4a864d60b6c7c5ba2",
   "version": 2
  },
- "canadabuys-contracts/daily/2026-12-28.parquet": {
-  "sha1": "69286c25bb8119b886484f8c2318c971ffc32614",
+ "canadabuys-contracts/2026-2027/m-2026-12.parquet": {
+  "sha1": "b0588ebdc60d87fe1621038998587828b008970e",
   "version": 2
  },
  "canadabuys-tenders/2009-2010/base.parquet": {
@@ -351,6 +271,10 @@
   "sha1": "2e175b7ea5079317de32fb7ef19e4566bed3bb2c",
   "version": 2
  },
+ "canadabuys-tenders/2021-2022/m-2026-12.parquet": {
+  "sha1": "d1c65a287a30432b519380a4c08aa4d632d3409d",
+  "version": 2
+ },
  "canadabuys-tenders/2022-2023/base.parquet": {
   "sha1": "816b55ebf7b2e943dfa50bdad4980531f07c4e98",
   "version": 2
@@ -367,12 +291,20 @@
   "sha1": "63e8b7ccc7a3b12dadbb5d797f8216925ab7899e",
   "version": 2
  },
+ "canadabuys-tenders/2023-2024/m-2026-12.parquet": {
+  "sha1": "a55054a53efbf79f062ece5f106e3c4789aa0186",
+  "version": 2
+ },
  "canadabuys-tenders/2024-2025/base.parquet": {
   "sha1": "8eabf1d4a64fa97de4191163d39a1a7a68d557ea",
   "version": 2
  },
  "canadabuys-tenders/2024-2025/m-2026-11.parquet": {
   "sha1": "af1b365f01330892c05724718d67afa1b0de7e88",
+  "version": 2
+ },
+ "canadabuys-tenders/2024-2025/m-2026-12.parquet": {
+  "sha1": "73f917fe2b577a6ca92e6e02f3f0caa13f19086a",
   "version": 2
  },
  "canadabuys-tenders/2025-2026/base.parquet": {
@@ -383,6 +315,10 @@
   "sha1": "83c1d956b39b1d3613562b358b659bf9de83b921",
   "version": 2
  },
+ "canadabuys-tenders/2025-2026/m-2026-12.parquet": {
+  "sha1": "e56aa2ab3faac71855b3f0fe2b1607b4cc0cc93b",
+  "version": 2
+ },
  "canadabuys-tenders/2026-2027/base.parquet": {
   "sha1": "8a8f80b2d680b79d57f87dd9e77308d345c1999b",
   "version": 2
@@ -391,128 +327,20 @@
   "sha1": "138a8c59cf4cfae358f956500f3b3aa8fe9bf7f5",
   "version": 2
  },
- "canadabuys-tenders/daily/2026-12-01.parquet": {
-  "sha1": "fc31f741446378467d470cf03a6fb02bdcd25d52",
+ "canadabuys-tenders/2026-2027/m-2026-12.parquet": {
+  "sha1": "be90da72f8940dbcda9c0b583dcdba43085abea2",
   "version": 2
  },
- "canadabuys-tenders/daily/2026-12-02.parquet": {
-  "sha1": "7e932ec55e25277b80b0b5f5fd45de8ff8dfb13c",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-03.parquet": {
-  "sha1": "ebb7c4c2906e6d5f99c52ef06bc04e4fef01ea8d",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-04.parquet": {
-  "sha1": "e6a65135ca57680996e3e20c57103091387b98ce",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-05.parquet": {
-  "sha1": "87a883b83dfe72bde32eff58400fe28c3aa62e8b",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-06.parquet": {
-  "sha1": "534dfa1693bce6d7923ada785e4260feb1351f7c",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-08.parquet": {
-  "sha1": "3f41959f8a9bd391c5418e68a3e1494a24f3a621",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-09.parquet": {
-  "sha1": "0e1f17766a5d227a2bcee006155cbce8d01acde5",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-10.parquet": {
-  "sha1": "5a6d449ab09f9efacf8384cdcd003dfeec99a5a5",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-11.parquet": {
-  "sha1": "ce4201b740a20ce6f5c77c20ded17dec98176a86",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-12.parquet": {
-  "sha1": "f3a1f908377315997823277515d3ed846d231c20",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-13.parquet": {
-  "sha1": "c89e563f0c8025f7035da113b47420f5d9c47573",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-14.parquet": {
-  "sha1": "ee9e2383e3842272bd57f7781798646edfe0a8c5",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-15.parquet": {
-  "sha1": "01273104b30c807807f8865eaaf7a75be1ffd090",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-16.parquet": {
-  "sha1": "62b5b8bbb2eea1f6264479a08bebbbc9b13205b9",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-17.parquet": {
-  "sha1": "feac1d8840447521e5bf8e23f085855369e5e1ec",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-18.parquet": {
-  "sha1": "124f98857223e25d019539323bb486c209817736",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-19.parquet": {
-  "sha1": "5d16982a9e4117999acbcb15e2f221530c684675",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-20.parquet": {
-  "sha1": "21e061fbf1d790bcfeae6e0adbf77773981aff81",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-21.parquet": {
-  "sha1": "752d8e938deff7fd7e57208dc07904c99fadee31",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-22.parquet": {
-  "sha1": "b4e3a3c971c42038e262dfa4867c7b0398a4ef68",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-23.parquet": {
-  "sha1": "621da4108f3dfcd5de7f0c6f14e1a9673a4c99d2",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-24.parquet": {
-  "sha1": "11c18933bbba44754f91a913f721cb5f4cf80f14",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-25.parquet": {
-  "sha1": "af2da22ccd8bfcf7975c364b5d99674e3791bc42",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-26.parquet": {
-  "sha1": "8ab3f541ff493a2ab73f727748bdb7173c054714",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-27.parquet": {
-  "sha1": "a734a5ad8a2534cd0d0cb705d8a09b6e9d9aeecd",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-28.parquet": {
-  "sha1": "744e16ae0a10f3255a3679dc1c15eadfcb48bd73",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-29.parquet": {
-  "sha1": "210b24c7f051ac740cf30bd6b05cb60fc5777c18",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-30.parquet": {
-  "sha1": "bedf6b21f1fc1b3c4e40e914828205873c7306a7",
-  "version": 2
- },
- "canadabuys-tenders/daily/2026-12-31.parquet": {
-  "sha1": "b4ec4ec3f3c0719d95f47ea94f8a0b759244e9ff",
+ "canadabuys-tenders/daily/2027-01-01.parquet": {
+  "sha1": "b7e07d7ae46d0296fb2f8a3a6e5cb00df6608a94",
   "version": 2
  },
  "canadabuys-tenders/undated/m-2026-11.parquet": {
   "sha1": "565d1a52c8efeaca19e46b623cd909c269b9c633",
+  "version": 2
+ },
+ "canadabuys-tenders/undated/m-2026-12.parquet": {
+  "sha1": "092d23d923ccf4e5da5102341c995250c98832ad",
   "version": 2
  },
  "toronto-awards/2010-2011/base.parquet": {
@@ -595,52 +423,8 @@
   "sha1": "13352d4f600780c0d0cb966c4f919685c359b6b2",
   "version": 2
  },
- "toronto-awards/daily/2026-12-01.parquet": {
-  "sha1": "092a8a6389ac763edf23271cc8b795e8a0db2b86",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-03.parquet": {
-  "sha1": "0e9e66632731017bcd01ace2c394a855d92a1a59",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-08.parquet": {
-  "sha1": "478ec12d2f2ab67dd5d18566de37c79b1d86769f",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-10.parquet": {
-  "sha1": "3dcb22c206121d7f5bdd5c49daf02a3e73bd1fe9",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-15.parquet": {
-  "sha1": "90fa9458d41be5f67c055a6dee5b4dd272ef89ec",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-16.parquet": {
-  "sha1": "bb061d8b0441450f5c3f2df06719b46847799602",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-17.parquet": {
-  "sha1": "00bd65807cf824e9b9d59039c2292f53e525aa40",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-18.parquet": {
-  "sha1": "2e0a67d85444883a6c9cc6dbf11cba50dddb7845",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-21.parquet": {
-  "sha1": "e48e5b41baacde3f94fd9691fbe1fd1dd548f2e4",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-23.parquet": {
-  "sha1": "1c64e21231adfbbf0d880e014dea6b14891cfac2",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-29.parquet": {
-  "sha1": "e15b01978f679ff3a27c60d944db5d0fa0d24df0",
-  "version": 2
- },
- "toronto-awards/daily/2026-12-30.parquet": {
-  "sha1": "d7e789a1fc3ec13b3a10385f9afb4edc75e5493b",
+ "toronto-awards/2026-2027/m-2026-12.parquet": {
+  "sha1": "bdcd8f008cc8e5b65410e7e87f4e373934b81bed",
   "version": 2
  },
  "toronto-awards/undated/base.parquet": {
@@ -649,6 +433,10 @@
  },
  "toronto-awards/undated/m-2026-11.parquet": {
   "sha1": "f714036829fd075a415ff142c024aa7fe905a1c8",
+  "version": 2
+ },
+ "toronto-awards/undated/m-2026-12.parquet": {
+  "sha1": "6b36d5b348dd6db50c0a0f3af897179fc5bf117e",
   "version": 2
  },
  "toronto-solicitations/2008-2009/base.parquet": {
@@ -727,84 +515,8 @@
   "sha1": "17db7c03972a214befdd799b583d9026cc5bcee0",
   "version": 2
  },
- "toronto-solicitations/daily/2026-12-01.parquet": {
-  "sha1": "df7c2bbc4e6fa0e933a40260cc0dfa35deb557b9",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-02.parquet": {
-  "sha1": "d808a895230adbf510aa9c40dc66b675d1cbdffa",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-03.parquet": {
-  "sha1": "8c2c858f1ef06c3857337a76d412da001d82a9f9",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-04.parquet": {
-  "sha1": "0f25f881fbb5f7be0a36684b5a3e987dd1ba42f6",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-05.parquet": {
-  "sha1": "60c50e71a1f2add3052969e3a54f87c5bf104f7d",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-09.parquet": {
-  "sha1": "c83b51ce3c48a3ad8376628426efe87478eb7d61",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-10.parquet": {
-  "sha1": "fcdb96f645298e485a934ea6f63a27491dab11e7",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-11.parquet": {
-  "sha1": "c33c0e84e7f590ed18ad29c9c547e8c536e24d2d",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-12.parquet": {
-  "sha1": "5e3f28b5c8283f936fa34db764268a1482016f5a",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-13.parquet": {
-  "sha1": "bde564221af938438203e0526781eb8857bca216",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-15.parquet": {
-  "sha1": "f3dd662ca6f64d087fc1477d6eae7baf9f153e47",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-16.parquet": {
-  "sha1": "0c6748f2a2281276a8db3a78a8a25d29ae6b6cbf",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-17.parquet": {
-  "sha1": "444456f2327085077e286699b607f6d4e0588b69",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-18.parquet": {
-  "sha1": "6d4b882676d78225b6556484204bddc80a22377a",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-19.parquet": {
-  "sha1": "f1d22cfc9d9907da08fb8c810ab62e6c766521a1",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-22.parquet": {
-  "sha1": "c924cd9800f6b52ba4805349ba3ea26899fed0e3",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-23.parquet": {
-  "sha1": "251218413be8927b206daa58d79fab48e52f70d5",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-24.parquet": {
-  "sha1": "5f74689d46d3495a82ebc9ccae65c360c69ec452",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-25.parquet": {
-  "sha1": "6459757953a4729dc19c92811332635f55c1d211",
-  "version": 2
- },
- "toronto-solicitations/daily/2026-12-31.parquet": {
-  "sha1": "81c09c6fc71329c455a3efe29f75b8917d27d9ab",
+ "toronto-solicitations/2026-2027/m-2026-12.parquet": {
+  "sha1": "a544561f47e4de56054c35251be7663b1fe128cb",
   "version": 2
  }
 }
